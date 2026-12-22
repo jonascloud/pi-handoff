@@ -4,7 +4,7 @@ At Pi's normal compaction boundary, the active model writes a handoff for a coll
 
 ## Install
 
-Requires Node.js 22.19 or newer. Tested with [Pi](https://pi.dev) 1.11.0. Use a GitHub account with read access to the repository:
+Requires Node.js 22.19 or newer. Tested with [Pi](https://pi.dev) 1.11.0.
 
 ```sh
 pi install git:github.com/jonascloud/pi-handoff

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Let the active model hand off work to a fresh context when Pi compacts the session.",
   "pi": { "extensions": ["./index.ts"] },
   "engines": { "node": ">=22.19.0" },
