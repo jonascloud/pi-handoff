@@ -1,0 +1,23 @@
+{
+  "name": "pi-handoff",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Let the active model hand off work to a fresh context when Pi compacts the session.",
+  "pi": { "extensions": ["./index.ts"] },
+  "engines": { "node": ">=22.19.0" },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.11.0",
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.3"
+  }
+}
